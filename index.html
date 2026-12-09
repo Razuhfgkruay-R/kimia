@@ -1123,7 +1123,7 @@
       <p class="popup-subtitle">Mohon baca informasi ini sebelum mulai mengerjakan ya bosqu</p>
 
       <div class="disclaimer-box">
-        Latihan soal ini disusun dengan kekurangan cukup banyak sumber latihan soal yang pernah di bahas, sehingga <strong>berpotensi terdapat kekeliruan</strong> pada butir soal, penulisan rumus, maupun kunci jawaban.<br><br>
+        Latihan soal ini disusun dari kumpulan soal yang dibagikan (No. 1 &ndash; 40 secara berurutan), sehingga <strong>berpotensi terdapat kekeliruan</strong> pada beberapa penulisan soal atau kunci.<br><br>
         Agar persiapan PSAS Kimia lebih maksimal, teman-teman sangat disarankan untuk tetap mempelajari sumber belajar lainnya:
         <ul class="disclaimer-list">
           <li>Latihan soal lain &amp; tugas harian</li>
@@ -1154,7 +1154,7 @@
         </div>
         <div class="brand-text">
           <h1>Latihan PSAS Kimia Kelas XII</h1>
-          <p>40 Soal &bull; Koloid, Sifat Koligatif, Elektrokimia &amp; Turunan Alkana</p>
+          <p>40 Soal Urut (No. 1&ndash;40) &bull; Koloid, Sifat Koligatif, Elektrokimia &amp; Turunan Alkana</p>
         </div>
       </div>
 
@@ -1218,7 +1218,7 @@
       <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
       <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan Soal Kimia</h2>
       <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
-        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta rumus dan pembahasan setiap soal, atau ulangi latihan dengan urutan soal dan pilihan acak baru.
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta rumus dan pembahasan setiap soal, atau ulangi latihan dari nomor 1.
       </p>
 
       <div class="result-stats-row">
@@ -1250,7 +1250,7 @@
             <polyline points="1 4 1 10 7 10"></polyline>
             <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
           </svg>
-          <span>Ulangi &amp; Acak Soal</span>
+          <span>Ulangi Latihan</span>
         </button>
       </div>
     </section>
@@ -1375,7 +1375,7 @@
               <span>Lihat Nilai</span>
             </button>
             <button type="button" class="neu-btn danger" id="btnDrawerReset" style="flex: 1;">
-              <span>Acak Ulang</span>
+              <span>Ulangi</span>
             </button>
           </div>
         </div>
@@ -1431,836 +1431,770 @@
       setInterval(detectDevTools, 1200);
 
       /* =========================================================
-         ILUSTRASI STRUKTUR KIMIA SVG (SOAL NO. 32 - 40)
+         ILUSTRASI STRUKTUR KIMIA SVG (SOAL NO. 32, 34, 35, 36, 38, 39, 40)
          ========================================================= */
       const visuals = {
         struct32: {
-          title: "Struktur Senyawa Turunan Alkana (Alkanol)",
+          title: "Gambar Gugus Fungsi (Soal No. 32)",
           svg: `
-            <svg width="340" height="105" viewBox="0 0 340 105" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="218" y="26" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">OH</text>
-              <line x1="218" y1="32" x2="218" y2="56" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="38" y="75" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="62" y1="70" x2="94" y2="70" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="122" y="75" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="146" y1="70" x2="188" y2="70" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="218" y="75" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="238" y1="70" x2="274" y2="70" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="302" y="75" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-            </svg>
-          `
-        },
-        struct33: {
-          title: "Struktur Senyawa Alkohol",
-          svg: `
-            <svg width="310" height="145" viewBox="0 0 310 145" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="155" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="155" y1="33" x2="155" y2="57" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="65" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="90" y1="72" x2="136" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="155" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
-              <line x1="174" y1="72" x2="218" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="242" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">OH</text>
-              <line x1="155" y1="84" x2="155" y2="108" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="155" y="128" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
+            <svg width="200" height="125" viewBox="0 0 200 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="80" y="28" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#dc2626">O</text>
+              <line x1="76" y1="35" x2="76" y2="68" stroke="#2d3748" stroke-width="2.4"/>
+              <line x1="84" y1="35" x2="84" y2="68" stroke="#2d3748" stroke-width="2.4"/>
+              <text x="80" y="92" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#2d3748">C</text>
+              <line x1="94" y1="86" x2="128" y2="86" stroke="#2d3748" stroke-width="2.4"/>
+              <text x="142" y="92" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#2d3748">H</text>
             </svg>
           `
         },
         struct34: {
-          title: "Struktur Senyawa Eter (Alkoksialkana)",
+          title: "Struktur Senyawa (Soal No. 34)",
           svg: `
-            <svg width="330" height="125" viewBox="0 0 330 125" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="45" y="45" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="70" y1="40" x2="108" y2="40" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="125" y="45" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="142" y1="40" x2="178" y2="40" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="200" y="45" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="222" y1="40" x2="258" y2="40" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="285" y="45" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="200" y1="53" x2="200" y2="80" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="200" y="102" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
+            <svg width="370" height="75" viewBox="0 0 370 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="42" y="44" text-anchor="middle" font-family="monospace" font-size="17" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
+              <line x1="68" y1="39" x2="96" y2="39" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="122" y="44" text-anchor="middle" font-family="monospace" font-size="17" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
+              <line x1="148" y1="39" x2="174" y2="39" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="190" y="44" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700" fill="#dc2626">O</text>
+              <line x1="206" y1="39" x2="232" y2="39" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="258" y="44" text-anchor="middle" font-family="monospace" font-size="17" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
+              <line x1="284" y1="39" x2="312" y2="39" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="338" y="44" text-anchor="middle" font-family="monospace" font-size="17" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
             </svg>
           `
         },
         struct35: {
-          title: "Struktur Senyawa Alkanal (Aldehid)",
+          title: "Struktur Senyawa (Soal No. 35)",
           svg: `
             <svg width="370" height="145" viewBox="0 0 370 145" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="275" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="271" y1="31" x2="271" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <line x1="279" y1="31" x2="279" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <text x="35" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="58" y1="72" x2="88" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="115" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="140" y1="72" x2="175" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="198" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="218" y1="72" x2="256" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="275" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
-              <line x1="292" y1="72" x2="322" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="338" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">H</text>
-              <line x1="198" y1="85" x2="198" y2="110" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="198" y="130" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
-            </svg>
-          `
-        },
-        struct36: {
-          title: "Struktur Senyawa Alkanon (Keton)",
-          svg: `
-            <svg width="340" height="145" viewBox="0 0 340 145" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="125" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="121" y1="31" x2="121" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <line x1="129" y1="31" x2="129" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <text x="45" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="70" y1="72" x2="106" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="125" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
-              <line x1="143" y1="72" x2="182" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="205" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="226" y1="72" x2="262" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="290" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="205" y1="85" x2="205" y2="110" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="205" y="130" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
-            </svg>
-          `
-        },
-        struct37: {
-          title: "Struktur Senyawa Keton (Tata Nama Trivial)",
-          svg: `
-            <svg width="390" height="105" viewBox="0 0 390 105" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="120" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="116" y1="31" x2="116" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <line x1="124" y1="31" x2="124" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <text x="42" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="66" y1="72" x2="102" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="120" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
-              <line x1="138" y1="72" x2="170" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="195" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#16a34a">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="218" y1="72" x2="248" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="272" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#16a34a">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="295" y1="72" x2="325" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="350" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#16a34a">CH<tspan dy="4" font-size="12">3</tspan></text>
-            </svg>
-          `
-        },
-        struct38: {
-          title: "Struktur Asam Karboksilat (Asam Alkanoat)",
-          svg: `
-            <svg width="380" height="145" viewBox="0 0 380 145" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="272" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="268" y1="31" x2="268" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <line x1="276" y1="31" x2="276" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <text x="38" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="62" y1="72" x2="94" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="115" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="136" y1="72" x2="170" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="195" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="218" y1="72" x2="254" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="272" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
-              <line x1="290" y1="72" x2="322" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="345" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">OH</text>
+              <text x="115" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
+              <line x1="115" y1="33" x2="115" y2="57" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="260" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
+              <line x1="256" y1="31" x2="256" y2="57" stroke="#2d3748" stroke-width="2"/>
+              <line x1="264" y1="31" x2="264" y2="57" stroke="#2d3748" stroke-width="2"/>
+              <text x="42" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
+              <line x1="68" y1="72" x2="98" y2="72" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="115" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="132" y1="72" x2="164" y2="72" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="190" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
+              <line x1="216" y1="72" x2="244" y2="72" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="260" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="276" y1="72" x2="306" y2="72" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="332" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
               <line x1="115" y1="85" x2="115" y2="110" stroke="#2d3748" stroke-width="2.2"/>
               <text x="115" y="130" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
             </svg>
           `
         },
-        struct39: {
-          title: "Struktur Senyawa Ester (Alkil Alkanoat)",
+        struct36: {
+          title: "Struktur Senyawa (Soal No. 36)",
           svg: `
-            <svg width="400" height="105" viewBox="0 0 400 105" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="188" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="184" y1="31" x2="184" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <line x1="192" y1="31" x2="192" y2="57" stroke="#2d3748" stroke-width="2"/>
-              <text x="38" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="62" y1="72" x2="90" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="115" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="138" y1="72" x2="170" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="188" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
-              <line x1="205" y1="72" x2="232" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="248" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
-              <line x1="264" y1="72" x2="288" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="310" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">2</tspan></text>
-              <line x1="332" y1="72" x2="352" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="374" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
+            <svg width="340" height="175" viewBox="0 0 340 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="45" y="38" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
+              <line x1="70" y1="33" x2="104" y2="33" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="125" y="38" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
+              <line x1="146" y1="33" x2="184" y2="33" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="205" y="38" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
+              <line x1="226" y1="33" x2="262" y2="33" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="290" y="38" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
+
+              <line x1="125" y1="45" x2="125" y2="72" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="125" y="92" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
+
+              <line x1="205" y1="45" x2="205" y2="72" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="205" y="92" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">C</text>
+              <line x1="219" y1="83" x2="246" y2="83" stroke="#2d3748" stroke-width="2"/>
+              <line x1="219" y1="90" x2="246" y2="90" stroke="#2d3748" stroke-width="2"/>
+              <text x="262" y="92" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
+
+              <line x1="205" y1="99" x2="205" y2="126" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="205" y="146" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">H</text>
+            </svg>
+          `
+        },
+        struct38_39: {
+          title: "Struktur Senyawa (Soal No. 38 & 39)",
+          svg: `
+            <svg width="330" height="115" viewBox="0 0 330 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="195" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
+              <line x1="191" y1="31" x2="191" y2="62" stroke="#2d3748" stroke-width="2"/>
+              <line x1="199" y1="31" x2="199" y2="62" stroke="#2d3748" stroke-width="2"/>
+              <text x="45" y="84" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">H<tspan dy="4" font-size="12">3</tspan><tspan dy="-4">C</tspan></text>
+              <line x1="70" y1="79" x2="108" y2="79" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="125" y="65" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#2d3748">H<tspan dy="3" font-size="11">2</tspan></text>
+              <text x="125" y="84" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="140" y1="79" x2="180" y2="79" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="195" y="84" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="210" y1="79" x2="250" y2="79" stroke="#2d3748" stroke-width="2.2"/>
+              <text x="275" y="84" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">OH</text>
             </svg>
           `
         },
         struct40: {
-          title: "Struktur Senyawa Alkil Halida (Haloalkana)",
+          title: "Struktur Senyawa (Soal No. 40)",
           svg: `
-            <svg width="330" height="145" viewBox="0 0 330 145" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="125" y="25" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#16a34a">Cl</text>
-              <line x1="125" y1="32" x2="125" y2="57" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="45" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="70" y1="72" x2="104" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="125" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="146" y1="72" x2="182" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="204" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH</text>
-              <line x1="226" y1="72" x2="262" y2="72" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="290" y="77" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">CH<tspan dy="4" font-size="12">3</tspan></text>
-              <line x1="204" y1="85" x2="204" y2="110" stroke="#2d3748" stroke-width="2.2"/>
-              <text x="204" y="130" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3b6ef6">CH<tspan dy="4" font-size="12">3</tspan></text>
+            <svg width="410" height="130" viewBox="0 0 410 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="90" y="26" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="142" y="26" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="242" y="26" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="292" y="26" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="342" y="26" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+
+              <line x1="90" y1="32" x2="90" y2="52" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="142" y1="32" x2="142" y2="52" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="242" y1="32" x2="242" y2="52" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="292" y1="32" x2="292" y2="52" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="342" y1="32" x2="342" y2="52" stroke="#5a677d" stroke-width="1.8"/>
+
+              <text x="36" y="70" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <line x1="50" y1="65" x2="76" y2="65" stroke="#5a677d" stroke-width="1.8"/>
+              <text x="90" y="70" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="104" y1="65" x2="128" y2="65" stroke="#2d3748" stroke-width="2"/>
+              <text x="142" y="70" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="156" y1="65" x2="180" y2="65" stroke="#2d3748" stroke-width="2"/>
+              <text x="194" y="70" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#dc2626">O</text>
+              <line x1="208" y1="65" x2="228" y2="65" stroke="#2d3748" stroke-width="2"/>
+              <text x="242" y="70" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="256" y1="65" x2="278" y2="65" stroke="#2d3748" stroke-width="2"/>
+              <text x="292" y="70" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="306" y1="65" x2="328" y2="65" stroke="#2d3748" stroke-width="2"/>
+              <text x="342" y="70" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#2d3748">C</text>
+              <line x1="356" y1="65" x2="380" y2="65" stroke="#5a677d" stroke-width="1.8"/>
+              <text x="394" y="70" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+
+              <line x1="90" y1="77" x2="90" y2="97" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="142" y1="77" x2="142" y2="97" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="242" y1="77" x2="242" y2="97" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="292" y1="77" x2="292" y2="97" stroke="#5a677d" stroke-width="1.8"/>
+              <line x1="342" y1="77" x2="342" y2="97" stroke="#5a677d" stroke-width="1.8"/>
+
+              <text x="90" y="114" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="142" y="114" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="242" y="114" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="292" y="114" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
+              <text x="342" y="114" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#3b6ef6">H</text>
             </svg>
           `
         }
       };
 
       /* =========================================================
-         BANK 40 SOAL KIMIA KELAS XII (k = kunci terenkripsi: (idx + 7) * 3)
+         BANK 40 SOAL URUT NO. 1 - 40 (k = kunci terenkripsi: (idx + 7) * 3)
          ========================================================= */
       const encodeKey = (idx) => (idx + 7) * 3;
       const decodeKey = (code) => Math.round(code / 3) - 7;
 
-      const questionGroups = [
-        // KELOMPOK 1: Sistem Koloid (No. 1 - 6)
+      const rawQuestions = [
+        // NO. 1
         {
-          groupId: "sistem-koloid",
-          shuffleWithin: true,
-          items: [
-            {
-              topic: "Ciri-Ciri Sistem Koloid",
-              q: "Perhatikan beberapa pernyataan mengenai sistem dispersi berikut:<br>(1) Ukuran partikel terdispersi berkisar antara 10<sup>&minus;7</sup> cm sampai 10<sup>&minus;5</sup> cm.<br>(2) Secara makroskopis tampak homogen, tetapi secara mikroskopis bersifat heterogen.<br>(3) Terdiri atas satu fase dan sangat stabil sehingga tidak pernah mengendap.<br>(4) Dapat dipisahkan menggunakan kertas saring biasa.<br>(5) Umumnya bersifat stabil dan tidak dapat disaring dengan kertas saring biasa.<br><br>Ciri-ciri yang tepat untuk sistem koloid ditunjukkan oleh nomor ....",
-              options: [
-                "(1), (2), dan (3)",
-                "(1), (2), dan (5)",
-                "(1), (3), dan (4)",
-                "(2), (3), dan (4)",
-                "(2), (4), dan (5)"
-              ],
-              k: encodeKey(1),
-              formula: "Ukuran Partikel 10⁻⁷–10⁻⁵ cm | 2 Fase | Stabil",
-              steps: "Koloid memiliki ukuran partikel 10<sup>&minus;7</sup> sampai 10<sup>&minus;5</sup> cm (1&ndash;100 nm), tampak homogen secara makroskopis tetapi heterogen 2 fase secara mikroskopis, umumnya stabil, dan tidak dapat disaring kertas saring biasa (pernyataan 3 ciri larutan sejati, pernyataan 4 ciri suspensi)."
-            },
-            {
-              topic: "Jenis-Jenis Koloid",
-              q: "Pasangan data yang paling tepat antara contoh koloid, fase terdispersi, dan medium pendispersinya adalah ....",
-              options: [
-                "Kabut &mdash; Padat dalam Gas",
-                "Asap &mdash; Cair dalam Gas",
-                "Santan &mdash; Cair dalam Cair",
-                "Batu apung &mdash; Padat dalam Gas",
-                "Agar-agar &mdash; Cair dalam Padat"
-              ],
-              k: encodeKey(2),
-              formula: "Emulsi = Fase Cair dalam Medium Cair",
-              steps: "Santan dan susu termasuk jenis koloid <strong>emulsi</strong> (cair terdispersi dalam cair). Kabut = cair dalam gas; asap = padat dalam gas; batu apung = gas dalam padat; agar-agar = padat dalam cair."
-            },
-            {
-              topic: "Jenis-Jenis Koloid",
-              q: "Keju, mentega, dan mutiara merupakan contoh sistem koloid yang memiliki jenis yang sama dengan fase terdispersi dan medium pendispersi berturut-turut adalah ....",
-              options: [
-                "padat dalam cair",
-                "cair dalam padat",
-                "gas dalam padat",
-                "cair dalam cair",
-                "padat dalam padat"
-              ],
-              k: encodeKey(1),
-              formula: "Emulsi Padat = Cair dalam Padat",
-              steps: "Keju, mentega, dan mutiara tergolong <strong>emulsi padat</strong>, yaitu sistem koloid dengan fase terdispersi <strong>cair</strong> di dalam medium pendispersi <strong>padat</strong>."
-            },
-            {
-              topic: "Sifat Koloid & Penerapannya",
-              q: "Pada pagi hari yang berkabut, berkas sinar matahari yang menembus celah-celah dedaunan terlihat sangat jelas lintasan cahayanya. Peristiwa ini terjadi karena partikel koloid menghamburkan cahaya, yang dikenal sebagai sifat ....",
-              options: [
-                "gerak Brown",
-                "elektroforesis",
-                "dialisis",
-                "efek Tyndall",
-                "koagulasi"
-              ],
-              k: encodeKey(3),
-              formula: "Efek Tyndall = Penghamburan Cahaya oleh Partikel Koloid",
-              steps: "Penghamburan berkas cahaya oleh partikel-partikel koloid sehingga lintasan cahaya tampak jelas (seperti sinar matahari menembus kabut atau sorot lampu mobil di malam berkabut) disebut <strong>efek Tyndall</strong>."
-            },
-            {
-              topic: "Sifat Koloid & Penerapannya",
-              q: "Kemampuan partikel koloid menyerap ion atau molekul pada permukaannya (adsorpsi) banyak dimanfaatkan dalam kehidupan sehari-hari, salah satunya adalah ....",
-              options: [
-                "penggunaan pesawat Cottrell pada cerobong asap pabrik",
-                "proses cuci darah bagi penderita gagal ginjal",
-                "penambahan silika gel di dalam kemasan sepatu atau makanan kering untuk mengikat uap air",
-                "pembentukan delta di muara sungai akibat bertemunya air sungai dan air laut",
-                "sorot lampu mobil yang tampak terang pada malam hari berkabut"
-              ],
-              k: encodeKey(2),
-              formula: "Adsorpsi = Penyerapan pada Permukaan Koloid",
-              steps: "Silika gel mengikat (mengadsorpsi) molekul uap air pada permukaannya agar kemasan tidak lembap. Pilihan A = elektroforesis, B = dialisis, D = koagulasi, dan E = efek Tyndall."
-            },
-            {
-              topic: "Sifat Koloid & Penerapannya",
-              q: "Perhatikan beberapa penerapan sifat koloid berikut:<br>(1) Penjernihan air keruh menggunakan tawas (Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>).<br>(2) Pemutihan gula tebu yang masih berwarna cokelat.<br>(3) Penyaringan debu pabrik menggunakan cerobong asap Cottrell.<br>(4) Proses hemodialisis pada pasien gagal ginjal.<br><br>Penerapan sifat <strong>koagulasi</strong> dan <strong>dialisis</strong> secara berturut-turut ditunjukkan oleh nomor ....",
-              options: [
-                "(1) dan (2)",
-                "(1) dan (4)",
-                "(2) dan (3)",
-                "(2) dan (4)",
-                "(3) dan (4)"
-              ],
-              k: encodeKey(1),
-              formula: "Koagulasi = Penggumpalan | Dialisis = Pemurnian lewat Membran",
-              steps: "Penjernihan air dengan tawas menggumpalkan koloid lumpur (<strong>koagulasi</strong>, no. 1), sedangkan cuci darah/hemodialisis memisahkan ion pengotor dari koloid darah melalui membran semipermeabel (<strong>dialisis</strong>, no. 4)."
-            }
-          ]
+          topic: "Sistem Koloid",
+          q: "1. Koloid berbeda dengan suspensi dalam hal berikut :<br>1. Ukuran partikel<br>2. Homogenitas sistem<br>3. Kestabilan sistem<br>4. Gerak partikel<br>Pernyataan yang benar adalah",
+          options: [
+            "1, 2, 3",
+            "1 dan 3",
+            "2 dan 4",
+            "4",
+            "Semua benar"
+          ],
+          k: encodeKey(4),
+          formula: "Perbandingan Sifat Koloid vs Suspensi",
+          steps: "Koloid dan suspensi berbeda dalam keempat aspek: ukuran partikel (koloid 1&ndash;100 nm, suspensi &gt; 100 nm), homogenitas sistem (koloid tampak homogen secara makroskopis, suspensi heterogen), kestabilan sistem (koloid stabil/sukar mengendap, suspensi mudah mengendap), dan gerak partikel (koloid mengalami gerak Brown, suspensi tidak)."
         },
-
-        // KELOMPOK 2: Sifat Koligatif Larutan (No. 7 - 16)
+        // NO. 2
         {
-          groupId: "sifat-koligatif",
-          shuffleWithin: true,
-          items: [
-            {
-              topic: "Konsep Sifat Koligatif Larutan",
-              q: "Di antara larutan-larutan berikut yang memiliki titik didih paling tinggi pada tekanan 1 atm adalah ....",
-              options: [
-                "Glukosa (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) 0,2 m",
-                "Urea (CO(NH<sub>2</sub>)<sub>2</sub>) 0,3 m",
-                "Natrium klorida (NaCl) 0,2 m",
-                "Kalsium klorida (CaCl<sub>2</sub>) 0,2 m",
-                "Sukrosa (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>) 0,4 m"
-              ],
-              k: encodeKey(3),
-              formula: "&Delta;T<sub>b</sub> = K<sub>b</sub> &middot; m &middot; i",
-              steps: "Titik didih tertinggi dimiliki larutan dengan jumlah partikel terlarut (m &times; i) terbesar:<br>&bull; Glukosa 0,2 m (nonelektrolit, i = 1) &rarr; 0,2<br>&bull; Urea 0,3 m (nonelektrolit, i = 1) &rarr; 0,3<br>&bull; NaCl 0,2 m (elektrolit kuat, n = 2) &rarr; 0,2 &times; 2 = 0,4<br>&bull; CaCl<sub>2</sub> 0,2 m (elektrolit kuat, n = 3) &rarr; 0,2 &times; 3 = <strong>0,6 (terbesar)</strong><br>&bull; Sukrosa 0,4 m (nonelektrolit, i = 1) &rarr; 0,4"
-            },
-            {
-              topic: "Perhitungan Sifat Koligatif (Kemolalan)",
-              q: "Sebanyak 18 gram glukosa (M<sub>r</sub> = 180) dilarutkan ke dalam 250 gram air. Kemolalan larutan glukosa tersebut adalah ....",
-              options: [
-                "0,1 m",
-                "0,2 m",
-                "0,4 m",
-                "0,5 m",
-                "1,0 m"
-              ],
-              k: encodeKey(2),
-              formula: "m = (massa / M<sub>r</sub>) &times; (1000 / p)",
-              steps: "m = (18 / 180) &times; (1000 / 250) = 0,1 mol &times; 4 = <strong>0,4 m</strong>."
-            },
-            {
-              topic: "Perhitungan Penurunan Tekanan Uap",
-              q: "Tekanan uap jenuh air murni pada suhu 25&deg;C adalah 24 mmHg. Jika ke dalam 90 gram air (M<sub>r</sub> = 18) dilarutkan 60 gram urea (M<sub>r</sub> = 60), maka penurunan tekanan uap larutan (&Delta;P) adalah ....",
-              options: [
-                "4 mmHg",
-                "6 mmHg",
-                "8 mmHg",
-                "16 mmHg",
-                "20 mmHg"
-              ],
-              k: encodeKey(0),
-              formula: "&Delta;P = P&deg; &middot; X<sub>terlarut</sub> = P&deg; &middot; [n<sub>t</sub> / (n<sub>t</sub> + n<sub>p</sub>)]",
-              steps: "n<sub>urea</sub> = 60 / 60 = 1 mol; n<sub>air</sub> = 90 / 18 = 5 mol.<br>X<sub>urea</sub> = 1 / (1 + 5) = 1/6.<br>&Delta;P = 24 mmHg &times; (1/6) = <strong>4 mmHg</strong>."
-            },
-            {
-              topic: "Perhitungan Kenaikan Titik Didih",
-              q: "Sebanyak 30 gram zat X nonelektrolit dilarutkan dalam 500 gram air. Jika diketahui K<sub>b</sub> air = 0,52&deg;C/m dan titik didih larutan tersebut adalah 100,52&deg;C, maka massa molekul relatif (M<sub>r</sub>) zat X adalah ....",
-              options: [
-                "30",
-                "45",
-                "60",
-                "90",
-                "120"
-              ],
-              k: encodeKey(2),
-              formula: "&Delta;T<sub>b</sub> = K<sub>b</sub> &middot; (massa / M<sub>r</sub>) &middot; (1000 / p)",
-              steps: "&Delta;T<sub>b</sub> = 100,52&deg;C &minus; 100&deg;C = 0,52&deg;C.<br>0,52 = 0,52 &times; (30 / M<sub>r</sub>) &times; (1000 / 500)<br>1 = (30 / M<sub>r</sub>) &times; 2 &rArr; M<sub>r</sub> = <strong>60</strong>."
-            },
-            {
-              topic: "Perhitungan Kenaikan Titik Didih Elektrolit",
-              q: "Larutan yang mengandung 11,7 gram NaCl (M<sub>r</sub> = 58,5) dalam 500 gram air terionisasi sempurna. Jika K<sub>b</sub> air = 0,52&deg;C/m, maka kenaikan titik didih larutan tersebut adalah ....",
-              options: [
-                "0,208&deg;C",
-                "0,416&deg;C",
-                "0,624&deg;C",
-                "0,832&deg;C",
-                "1,040&deg;C"
-              ],
-              k: encodeKey(1),
-              formula: "&Delta;T<sub>b</sub> = K<sub>b</sub> &middot; m &middot; i  (NaCl &rarr; Na<sup>+</sup> + Cl<sup>&minus;</sup>, n = 2)",
-              steps: "Terionisasi sempurna (&alpha; = 1), maka i = n = 2.<br>m = (11,7 / 58,5) &times; (1000 / 500) = 0,2 &times; 2 = 0,4 m.<br>&Delta;T<sub>b</sub> = 0,52 &times; 0,4 &times; 2 = <strong>0,416&deg;C</strong>."
-            },
-            {
-              topic: "Perhitungan Penurunan Titik Beku",
-              q: "Sebanyak 6,2 gram etilen glikol (C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>, M<sub>r</sub> = 62) dilarutkan ke dalam 200 gram air. Jika diketahui K<sub>f</sub> air = 1,86&deg;C/m, maka titik beku larutan tersebut adalah ....",
-              options: [
-                "&minus;0,93&deg;C",
-                "&minus;1,86&deg;C",
-                "&minus;3,72&deg;C",
-                "+0,93&deg;C",
-                "+1,86&deg;C"
-              ],
-              k: encodeKey(0),
-              formula: "&Delta;T<sub>f</sub> = K<sub>f</sub> &middot; m  |  T<sub>f</sub> = 0&deg;C &minus; &Delta;T<sub>f</sub>",
-              steps: "m = (6,2 / 62) &times; (1000 / 200) = 0,1 &times; 5 = 0,5 m.<br>&Delta;T<sub>f</sub> = 1,86 &times; 0,5 = 0,93&deg;C.<br>T<sub>f</sub> = 0 &minus; 0,93 = <strong>&minus;0,93&deg;C</strong>."
-            },
-            {
-              topic: "Perhitungan Derajat Ionisasi (&alpha;)",
-              q: "Suatu larutan elektrolit biner 0,1 m membeku pada suhu &minus;0,3348&deg;C. Jika K<sub>f</sub> air = 1,86&deg;C/m, maka derajat ionisasi (&alpha;) elektrolit tersebut adalah ....",
-              options: [
-                "0,50",
-                "0,60",
-                "0,75",
-                "0,80",
-                "0,90"
-              ],
-              k: encodeKey(3),
-              formula: "&Delta;T<sub>f</sub> = K<sub>f</sub> &middot; m &middot; i  |  i = 1 + (n &minus; 1)&alpha;",
-              steps: "&Delta;T<sub>f</sub> = 0 &minus; (&minus;0,3348) = 0,3348&deg;C.<br>0,3348 = 1,86 &times; 0,1 &times; i &rArr; i = 0,3348 / 0,186 = 1,8.<br>Elektrolit biner (n = 2): 1,8 = 1 + (2 &minus; 1)&alpha; &rArr; &alpha; = <strong>0,80</strong>."
-            },
-            {
-              topic: "Perhitungan Tekanan Osmotik",
-              q: "Sebanyak 500 mL larutan mengandung 17,1 gram gula tebu (M<sub>r</sub> = 342) pada suhu 27&deg;C. Jika tetapan gas R = 0,082 L&middot;atm/mol&middot;K, tekanan osmotik larutan tersebut adalah ....",
-              options: [
-                "1,23 atm",
-                "2,46 atm",
-                "3,69 atm",
-                "4,92 atm",
-                "6,15 atm"
-              ],
-              k: encodeKey(1),
-              formula: "&pi; = M &middot; R &middot; T",
-              steps: "M = (17,1 / 342) &times; (1000 / 500) = 0,05 &times; 2 = 0,1 M.<br>T = 27 + 273 = 300 K.<br>&pi; = 0,1 &times; 0,082 &times; 300 = <strong>2,46 atm</strong>."
-            },
-            {
-              topic: "Penerapan Sifat Koligatif Larutan",
-              q: "Di negara beriklim dingin, saat musim salju sering ditambahkan senyawa etilen glikol ke dalam air radiator mobil. Penerapan sifat koligatif larutan yang terjadi pada peristiwa tersebut adalah ....",
-              options: [
-                "penurunan tekanan uap jenuh",
-                "kenaikan titik didih",
-                "penurunan titik beku",
-                "tekanan osmotik",
-                "osmosis balik"
-              ],
-              k: encodeKey(2),
-              formula: "Penambahan Zat Terlarut Menurunkan Titik Beku Pelarut",
-              steps: "Etilen glikol berfungsi sebagai zat antibeku (<i>antifreeze</i>) yang menurunkan titik beku air radiator agar tidak membeku dan merusak mesin saat suhu ekstrem."
-            },
-            {
-              topic: "Penerapan Sifat Koligatif Larutan",
-              q: "Perhatikan beberapa peristiwa berikut:<br>(1) Pemberian cairan infus yang harus isotonik dengan cairan darah.<br>(2) Penggunaan garam dapur untuk membunuh lintah.<br>(3) Penambahan garam pada es batu saat pembuatan es putar.<br>(4) Proses pengolahan air laut menjadi air tawar melalui membran semipermeabel dengan tekanan tinggi.<br><br>Peristiwa yang merupakan penerapan <strong>tekanan osmotik</strong> ditunjukkan oleh nomor ....",
-              options: [
-                "(1), (2), dan (3)",
-                "(1), (2), dan (4)",
-                "(1), (3), dan (4)",
-                "(2), (3), dan (4)",
-                "(1) dan (3) saja"
-              ],
-              k: encodeKey(1),
-              formula: "Tekanan Osmotik & Osmosis Balik",
-              steps: "Cairan infus isotonik (1), pembasmian lintah dengan garam (2), dan desalinasi osmosis balik (4) menerapkan prinsip tekanan osmotik. Nomor (3) merupakan penerapan penurunan titik beku."
-            }
-          ]
+          topic: "Sistem Koloid",
+          q: "2. Sistem koloid yang dibentuk dengan mendispersikan partikel zat padat kedalam zat cair disebut",
+          options: [
+            "Gel",
+            "Aerosol",
+            "Buih",
+            "Sol",
+            "Asap"
+          ],
+          k: encodeKey(3),
+          formula: "Sol = Fase Padat Terdispersi dalam Medium Cair",
+          steps: "Sistem koloid dengan fase terdispersi zat padat di dalam medium pendispersi zat cair disebut <strong>sol</strong> (contohnya: cat, tinta, sol emas, dan sol belerang)."
         },
-
-        // KELOMPOK 3: Redoks & Elektrokimia (No. 17 - 31)
+        // NO. 3
         {
-          groupId: "redoks-elektrokimia",
-          shuffleWithin: true,
-          items: [
-            {
-              topic: "Bilangan Oksidasi (Redoks)",
-              q: "Bilangan oksidasi atom krom (Cr) dalam ion dikromat (Cr<sub>2</sub>O<sub>7</sub><sup>2&minus;</sup>) dan senyawa kalium kromat (K<sub>2</sub>CrO<sub>4</sub>) secara berturut-turut adalah ....",
-              options: [
-                "+3 dan +6",
-                "+6 dan +3",
-                "+6 dan +6",
-                "+7 dan +6",
-                "+12 dan +6"
-              ],
-              k: encodeKey(2),
-              formula: "&Sigma; Biloks Ion = Muatan Ion | &Sigma; Biloks Senyawa Netral = 0",
-              steps: "&bull; Pada Cr<sub>2</sub>O<sub>7</sub><sup>2&minus;</sup>: 2(Cr) + 7(&minus;2) = &minus;2 &rArr; 2(Cr) = +12 &rArr; Cr = <strong>+6</strong>.<br>&bull; Pada K<sub>2</sub>CrO<sub>4</sub>: 2(+1) + Cr + 4(&minus;2) = 0 &rArr; Cr &minus; 6 = 0 &rArr; Cr = <strong>+6</strong>."
-            },
-            {
-              topic: "Oksidator, Reduktor & Hasil Reaksi",
-              q: "Perhatikan persamaan reaksi redoks berikut:<br>MnO<sub>2</sub>(s) + 4HCl(aq) &rarr; MnCl<sub>2</sub>(aq) + Cl<sub>2</sub>(g) + 2H<sub>2</sub>O(l)<br><br>Zat yang berperan sebagai <strong>oksidator</strong> dan <strong>hasil oksidasi</strong> berturut-turut adalah ....",
-              options: [
-                "MnO<sub>2</sub> dan MnCl<sub>2</sub>",
-                "MnO<sub>2</sub> dan Cl<sub>2</sub>",
-                "HCl dan MnCl<sub>2</sub>",
-                "HCl dan Cl<sub>2</sub>",
-                "MnCl<sub>2</sub> dan Cl<sub>2</sub>"
-              ],
-              k: encodeKey(1),
-              formula: "Oksidator = Zat yang Tereduksi | Hasil Oksidasi = Produk Kenaikan Biloks",
-              steps: "&bull; Biloks Mn turun dari +4 (MnO<sub>2</sub>) menjadi +2 (MnCl<sub>2</sub>) &rArr; <strong>MnO<sub>2</sub></strong> mengalami reduksi sehingga disebut <strong>oksidator</strong>.<br>&bull; Biloks Cl naik dari &minus;1 (HCl) menjadi 0 (Cl<sub>2</sub>) &rArr; <strong>Cl<sub>2</sub></strong> adalah <strong>hasil oksidasi</strong>."
-            },
-            {
-              topic: "Identifikasi Reaksi Redoks",
-              q: "Di antara persamaan reaksi berikut yang merupakan <strong>reaksi redoks</strong> adalah ....",
-              options: [
-                "NaOH(aq) + HCl(aq) &rarr; NaCl(aq) + H<sub>2</sub>O(l)",
-                "CaCO<sub>3</sub>(s) &rarr; CaO(s) + CO<sub>2</sub>(g)",
-                "AgNO<sub>3</sub>(aq) + NaCl(aq) &rarr; AgCl(s) + NaNO<sub>3</sub>(aq)",
-                "Zn(s) + 2HCl(aq) &rarr; ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g)",
-                "BaCl<sub>2</sub>(aq) + H<sub>2</sub>SO<sub>4</sub>(aq) &rarr; BaSO<sub>4</sub>(s) + 2HCl(aq)"
-              ],
-              k: encodeKey(3),
-              formula: "Ciri Reaksi Redoks: Terjadi Perubahan Biloks (Sering Ada Unsur Bebas)",
-              steps: "Pada reaksi Zn(s) + 2HCl(aq) &rarr; ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g), terdapat unsur bebas Zn (biloks 0 &rarr; +2, oksidasi) dan gas H<sub>2</sub> (biloks H: +1 &rarr; 0, reduksi). Reaksi lainnya tidak mengalami perubahan biloks."
-            },
-            {
-              topic: "Contoh Reaksi Redoks Sehari-hari",
-              q: "Perhatikan beberapa peristiwa dalam kehidupan sehari-hari berikut:<br>(1) Proses fotosintesis pada tumbuhan hijau.<br>(2) Perkaratan (korosi) pagar besi di lingkungan lembap.<br>(3) Melarutnya gula pasir di dalam air panas.<br>(4) Pengolahan bijih besi di tanur tinggi industri pertambangan.<br><br>Peristiwa yang melibatkan reaksi redoks ditunjukkan oleh nomor ....",
-              options: [
-                "(1), (2), dan (3)",
-                "(1), (2), dan (4)",
-                "(1), (3), dan (4)",
-                "(2), (3), dan (4)",
-                "(1) dan (3) saja"
-              ],
-              k: encodeKey(1),
-              formula: "Contoh Redoks: Fotosintesis, Korosi Logam & Pengolahan Bijih Logam",
-              steps: "Fotosintesis (1), korosi logam (2), dan reduksi bijih logam (4) melibatkan serah terima elektron dan perubahan biloks. Melarutnya gula pasir (3) hanyalah perubahan fisika."
-            },
-            {
-              topic: "Penerapan Redoks (Pencegahan Korosi)",
-              q: "Salah satu contoh penerapan reaksi redoks dalam kehidupan sehari-hari adalah pencegahan korosi pada pipa besi bawah tanah dengan menghubungkannya pada logam yang lebih mudah teroksidasi (perlindungan katodik). Berdasarkan deret Volta (Li&ndash;K&ndash;Ba&ndash;Ca&ndash;Na&ndash;Mg&ndash;Al&ndash;Mn&ndash;Zn&ndash;Cr&ndash;Fe&ndash;Ni&ndash;Sn&ndash;Pb&ndash;(H)&ndash;Cu&ndash;Ag&ndash;Au), logam yang paling tepat digunakan untuk melindungi besi (Fe) adalah ....",
-              options: [
-                "tembaga (Cu)",
-                "perak (Ag)",
-                "timah (Sn)",
-                "magnesium (Mg)",
-                "timbal (Pb)"
-              ],
-              k: encodeKey(3),
-              formula: "Perlindungan Katodik = Pilih Logam di Sebelah Kiri Fe pada Deret Volta",
-              steps: "Logam pelindung (anoda korban) harus memiliki potensial reduksi lebih negatif (berada di <strong>sebelah kiri Fe</strong> dalam deret Volta) agar lebih mudah teroksidasi dibandingkan besi, yaitu <strong>magnesium (Mg)</strong>."
-            },
-            {
-              topic: "Penyetaraan Reaksi Redoks (Suasana Asam)",
-              q: "Reaksi redoks berikut berlangsung dalam <strong>suasana asam</strong>:<br><i>a</i>MnO<sub>4</sub><sup>&minus;</sup>(aq) + <i>b</i>Fe<sup>2+</sup>(aq) + <i>c</i>H<sup>+</sup>(aq) &rarr; <i>d</i>Mn<sup>2+</sup>(aq) + <i>e</i>Fe<sup>3+</sup>(aq) + <i>f</i>H<sub>2</sub>O(l)<br><br>Setelah reaksi disetarakan, nilai koefisien <i>a</i>, <i>b</i>, dan <i>c</i> secara berturut-turut adalah ....",
-              options: [
-                "1, 5, dan 8",
-                "1, 3, dan 4",
-                "2, 5, dan 16",
-                "1, 5, dan 4",
-                "2, 10, dan 8"
-              ],
-              k: encodeKey(0),
-              formula: "Metode PBO / Setengah Reaksi Suasana Asam",
-              steps: "Reduksi: MnO<sub>4</sub><sup>&minus;</sup> &rarr; Mn<sup>2+</sup> (turun 5e<sup>&minus;</sup>).<br>Oksidasi: Fe<sup>2+</sup> &rarr; Fe<sup>3+</sup> (naik 1e<sup>&minus;</sup>, kali 5).<br>Setarakan O dengan H<sub>2</sub>O dan H dengan H<sup>+</sup>:<br><strong>1</strong>MnO<sub>4</sub><sup>&minus;</sup> + <strong>5</strong>Fe<sup>2+</sup> + <strong>8</strong>H<sup>+</sup> &rarr; 1Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O."
-            },
-            {
-              topic: "Penyetaraan Reaksi Redoks (Suasana Basa)",
-              q: "Reaksi redoks berikut berlangsung dalam <strong>suasana basa</strong>:<br><i>a</i>Cl<sub>2</sub>(g) + <i>b</i>IO<sub>3</sub><sup>&minus;</sup>(aq) + <i>c</i>OH<sup>&minus;</sup>(aq) &rarr; <i>d</i>Cl<sup>&minus;</sup>(aq) + <i>e</i>IO<sub>4</sub><sup>&minus;</sup>(aq) + <i>f</i>H<sub>2</sub>O(l)<br><br>Nilai koefisien <i>a</i>, <i>b</i>, dan <i>c</i> agar persamaan reaksi tersebut setara adalah ....",
-              options: [
-                "1, 1, dan 2",
-                "1, 2, dan 2",
-                "2, 1, dan 4",
-                "2, 3, dan 6",
-                "3, 1, dan 6"
-              ],
-              k: encodeKey(0),
-              formula: "Metode Setengah Reaksi Suasana Basa",
-              steps: "Reduksi: Cl<sub>2</sub> + 2e<sup>&minus;</sup> &rarr; 2Cl<sup>&minus;</sup>.<br>Oksidasi: IO<sub>3</sub><sup>&minus;</sup> + 2OH<sup>&minus;</sup> &rarr; IO<sub>4</sub><sup>&minus;</sup> + H<sub>2</sub>O + 2e<sup>&minus;</sup>.<br>Jumlahkan: <strong>1</strong>Cl<sub>2</sub> + <strong>1</strong>IO<sub>3</sub><sup>&minus;</sup> + <strong>2</strong>OH<sup>&minus;</sup> &rarr; 2Cl<sup>&minus;</sup> + 1IO<sub>4</sub><sup>&minus;</sup> + 1H<sub>2</sub>O."
-            },
-            {
-              topic: "Konsep Hukum Faraday",
-              q: "Menurut Hukum Faraday I, massa zat yang diendapkan atau dibebaskan pada suatu elektroda selama proses elektrolisis berbanding lurus dengan jumlah muatan listrik yang mengalir. Jika dalam suatu sel elektrolisis dialirkan muatan listrik sebesar 19.300 Coulomb, maka jumlah mol elektron (F) yang terlibat adalah ....",
-              options: [
-                "0,1 F",
-                "0,2 F",
-                "0,5 F",
-                "1,0 F",
-                "2,0 F"
-              ],
-              k: encodeKey(1),
-              formula: "1 Faraday (F) = 1 mol e⁻ = 96.500 Coulomb",
-              steps: "Jumlah Faraday (F) = Q / 96.500 = 19.300 / 96.500 = <strong>0,2 F</strong>."
-            },
-            {
-              topic: "Menghitung Potensial Sel (E&deg;sel)",
-              q: "Diketahui data potensial reduksi standar (E&deg;):<br>Ag<sup>+</sup>(aq) + e<sup>&minus;</sup> &rarr; Ag(s) &nbsp;&nbsp; E&deg; = +0,80 V<br>Zn<sup>2+</sup>(aq) + 2e<sup>&minus;</sup> &rarr; Zn(s) &nbsp;&nbsp; E&deg; = &minus;0,76 V<br><br>Harga potensial sel standar (E&deg;<sub>sel</sub>) yang dihasilkan oleh kedua elektroda tersebut adalah ....",
-              options: [
-                "+0,04 V",
-                "&minus;0,04 V",
-                "+1,56 V",
-                "&minus;1,56 V",
-                "+2,36 V"
-              ],
-              k: encodeKey(2),
-              formula: "E&deg;<sub>sel</sub> = E&deg;<sub>katoda</sub> &minus; E&deg;<sub>anoda</sub>",
-              steps: "Katoda memiliki E&deg; lebih besar (Ag = +0,80 V), sedangkan Anoda memiliki E&deg; lebih kecil (Zn = &minus;0,76 V).<br>E&deg;<sub>sel</sub> = +0,80 &minus; (&minus;0,76) = <strong>+1,56 V</strong>."
-            },
-            {
-              topic: "Potensial Sel & Kespontanan Reaksi",
-              q: "Diketahui data potensial elektroda standar berikut:<br>Mg<sup>2+</sup> + 2e<sup>&minus;</sup> &rarr; Mg &nbsp;&nbsp; E&deg; = &minus;2,37 V<br>Al<sup>3+</sup> + 3e<sup>&minus;</sup> &rarr; Al &nbsp;&nbsp; E&deg; = &minus;1,66 V<br>Ni<sup>2+</sup> + 2e<sup>&minus;</sup> &rarr; Ni &nbsp;&nbsp; E&deg; = &minus;0,25 V<br>Cu<sup>2+</sup> + 2e<sup>&minus;</sup> &rarr; Cu &nbsp;&nbsp; E&deg; = +0,34 V<br><br>Reaksi redoks di bawah ini yang dapat berlangsung secara <strong>spontan</strong> adalah ....",
-              options: [
-                "Ni(s) + Mg<sup>2+</sup>(aq) &rarr; Ni<sup>2+</sup>(aq) + Mg(s)",
-                "Cu(s) + Ni<sup>2+</sup>(aq) &rarr; Cu<sup>2+</sup>(aq) + Ni(s)",
-                "2Al(s) + 3Mg<sup>2+</sup>(aq) &rarr; 2Al<sup>3+</sup>(aq) + 3Mg(s)",
-                "3Ni(s) + 2Al<sup>3+</sup>(aq) &rarr; 3Ni<sup>2+</sup>(aq) + 2Al(s)",
-                "Mg(s) + Cu<sup>2+</sup>(aq) &rarr; Mg<sup>2+</sup>(aq) + Cu(s)"
-              ],
-              k: encodeKey(4),
-              formula: "Reaksi Spontan Jika E&deg;<sub>sel</sub> &gt; 0 (E&deg;<sub>katoda</sub> &gt; E&deg;<sub>anoda</sub>)",
-              steps: "Pada reaksi Mg(s) + Cu<sup>2+</sup>(aq) &rarr; Mg<sup>2+</sup>(aq) + Cu(s), Mg teroksidasi di anoda (&minus;2,37 V) dan Cu<sup>2+</sup> tereduksi di katoda (+0,34 V), menghasilkan E&deg;<sub>sel</sub> = +0,34 &minus; (&minus;2,37) = <strong>+2,71 V (&gt; 0, spontan)</strong>."
-            },
-            {
-              topic: "Notasi Sel Volta",
-              q: "Diketahui potensial elektroda standar:<br>Fe<sup>2+</sup>(aq) + 2e<sup>&minus;</sup> &rarr; Fe(s) &nbsp;&nbsp; E&deg; = &minus;0,44 V<br>Ag<sup>+</sup>(aq) + e<sup>&minus;</sup> &rarr; Ag(s) &nbsp;&nbsp; E&deg; = +0,80 V<br><br>Penulisan notasi sel (diagram sel) Volta yang tepat untuk kedua elektroda tersebut adalah ....",
-              options: [
-                "Ag | Ag<sup>+</sup> || Fe<sup>2+</sup> | Fe",
-                "Ag<sup>+</sup> | Ag || Fe | Fe<sup>2+</sup>",
-                "Fe | Fe<sup>2+</sup> || Ag<sup>+</sup> | Ag",
-                "Fe<sup>2+</sup> | Fe || Ag | Ag<sup>+</sup>",
-                "Fe | Ag<sup>+</sup> || Fe<sup>2+</sup> | Ag"
-              ],
-              k: encodeKey(2),
-              formula: "Anoda | Ion Anoda || Ion Katoda | Katoda",
-              steps: "Logam Fe memiliki E&deg; lebih kecil (&minus;0,44 V) sehingga berperan sebagai Anoda (oksidasi: Fe &rarr; Fe<sup>2+</sup>), sedangkan Ag (+0,80 V) sebagai Katoda (reduksi: Ag<sup>+</sup> &rarr; Ag). Notasi selnya: <strong>Fe | Fe<sup>2+</sup> || Ag<sup>+</sup> | Ag</strong>."
-            },
-            {
-              topic: "Notasi Sel & Rangkaian Sel Volta",
-              q: "Suatu sel Volta tersusun dari elektroda aluminium (Al, E&deg; = &minus;1,66 V) yang dicelupkan ke dalam larutan Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> dan elektroda tembaga (Cu, E&deg; = +0,34 V) yang dicelupkan ke dalam larutan CuSO<sub>4</sub>. Berdasarkan rangkaian tersebut, pernyataan yang benar mengenai notasi sel dan arah aliran elektronnya adalah ....",
-              options: [
-                "Notasi sel Cu | Cu<sup>2+</sup> || Al<sup>3+</sup> | Al, elektron mengalir dari Cu ke Al",
-                "Notasi sel Al | Al<sup>3+</sup> || Cu<sup>2+</sup> | Cu, elektron mengalir dari Al ke Cu",
-                "Notasi sel Al | Al<sup>3+</sup> || Cu<sup>2+</sup> | Cu, elektron mengalir dari Cu ke Al",
-                "Notasi sel Al<sup>3+</sup> | Al || Cu | Cu<sup>2+</sup>, elektron mengalir dari Al ke Cu",
-                "Notasi sel Cu<sup>2+</sup> | Cu || Al | Al<sup>3+</sup>, elektron mengalir dari Cu ke Al"
-              ],
-              k: encodeKey(1),
-              formula: "Anoda (&minus;, Oksidasi) &rarr; Aliran Elektron &rarr; Katoda (+, Reduksi)",
-              steps: "Al memiliki E&deg; lebih negatif sehingga menjadi Anoda (kutub negatif, melepas elektron) dan Cu menjadi Katoda (kutub positif, menerima elektron). Notasi selnya <strong>Al | Al<sup>3+</sup> || Cu<sup>2+</sup> | Cu</strong> dan elektron mengalir dari <strong>Al ke Cu</strong>."
-            },
-            {
-              topic: "Reaksi Elektrolisis",
-              q: "Pada elektrolisis <strong>larutan</strong> NaCl menggunakan elektroda karbon (C), reaksi yang terjadi di <strong>katoda</strong> dan <strong>anoda</strong> secara berturut-turut adalah ....",
-              options: [
-                "Na<sup>+</sup>(aq) + e<sup>&minus;</sup> &rarr; Na(s) dan 2Cl<sup>&minus;</sup>(aq) &rarr; Cl<sub>2</sub>(g) + 2e<sup>&minus;</sup>",
-                "2H<sub>2</sub>O(l) + 2e<sup>&minus;</sup> &rarr; H<sub>2</sub>(g) + 2OH<sup>&minus;</sup>(aq) dan 2Cl<sup>&minus;</sup>(aq) &rarr; Cl<sub>2</sub>(g) + 2e<sup>&minus;</sup>",
-                "2H<sub>2</sub>O(l) + 2e<sup>&minus;</sup> &rarr; H<sub>2</sub>(g) + 2OH<sup>&minus;</sup>(aq) dan 2H<sub>2</sub>O(l) &rarr; 4H<sup>+</sup>(aq) + O<sub>2</sub>(g) + 4e<sup>&minus;</sup>",
-                "2H<sup>+</sup>(aq) + 2e<sup>&minus;</sup> &rarr; H<sub>2</sub>(g) dan 2Cl<sup>&minus;</sup>(aq) &rarr; Cl<sub>2</sub>(g) + 2e<sup>&minus;</sup>",
-                "Na<sup>+</sup>(aq) + e<sup>&minus;</sup> &rarr; Na(s) dan 4OH<sup>&minus;</sup>(aq) &rarr; 2H<sub>2</sub>O(l) + O<sub>2</sub>(g) + 4e<sup>&minus;</sup>"
-              ],
-              k: encodeKey(1),
-              formula: "Katoda: Kation IA/IIA (Larutan) &rarr; Air Tereduksi | Anoda Inert + Halida &rarr; Anion Teroksidasi",
-              steps: "&bull; <strong>Katoda:</strong> Karena berupa <i>larutan</i> dan Na<sup>+</sup> adalah kation Golongan IA, maka molekul air yang tereduksi: 2H<sub>2</sub>O(l) + 2e<sup>&minus;</sup> &rarr; H<sub>2</sub>(g) + 2OH<sup>&minus;</sup>(aq).<br>&bull; <strong>Anoda:</strong> Elektroda C bersifat inert dan anion Cl<sup>&minus;</sup> termasuk Golongan VIIA, maka anion teroksidasi: 2Cl<sup>&minus;</sup>(aq) &rarr; Cl<sub>2</sub>(g) + 2e<sup>&minus;</sup>."
-            },
-            {
-              topic: "Perhitungan Hukum Faraday I",
-              q: "Larutan AgNO<sub>3</sub> dielektrolisis dengan arus listrik sebesar 10 ampere selama 965 detik. Jika diketahui A<sub>r</sub> Ag = 108, maka massa logam perak yang mengendap di katoda adalah ....",
-              options: [
-                "1,08 gram",
-                "2,16 gram",
-                "5,40 gram",
-                "10,80 gram",
-                "21,60 gram"
-              ],
-              k: encodeKey(3),
-              formula: "w = (e &times; i &times; t) / 96.500  |  e = A<sub>r</sub> / muatan ion",
-              steps: "Ag<sup>+</sup> + e<sup>&minus;</sup> &rarr; Ag, maka e = 108 / 1 = 108.<br>w = (108 &times; 10 &times; 965) / 96.500 = 108 &times; 0,1 = <strong>10,80 gram</strong>."
-            },
-            {
-              topic: "Perhitungan Hukum Faraday II",
-              q: "Arus listrik yang sama dialirkan secara seri ke dalam larutan AgNO<sub>3</sub> dan larutan CuSO<sub>4</sub>. Jika pada sel pertama mengendap logam perak (Ag) sebanyak 5,4 gram (A<sub>r</sub> Ag = 108), maka massa logam tembaga (Cu, A<sub>r</sub> = 63,5) yang mengendap pada sel kedua adalah ....",
-              options: [
-                "1,5875 gram",
-                "3,1750 gram",
-                "6,3500 gram",
-                "10,800 gram",
-                "12,700 gram"
-              ],
-              k: encodeKey(0),
-              formula: "w<sub>1</sub> / w<sub>2</sub> = e<sub>1</sub> / e<sub>2</sub>",
-              steps: "e<sub>Ag</sub> = 108 / 1 = 108; e<sub>Cu</sub> = 63,5 / 2 = 31,75 (dari Cu<sup>2+</sup>).<br>5,4 / w<sub>Cu</sub> = 108 / 31,75<br>w<sub>Cu</sub> = (5,4 &times; 31,75) / 108 = 0,05 &times; 31,75 = <strong>1,5875 gram</strong>."
-            }
-          ]
+          topic: "Sistem Koloid",
+          q: "3. Buih adalah sistem dispersi pada",
+          options: [
+            "Gas terdispersi dalam zat padat",
+            "Zat padat terdispersi dalam zat cair",
+            "Gas terdispersi dalam zat cair",
+            "Zat cair terdispersi dalam zat cair",
+            "Zat cair terdispersi dalam gas"
+          ],
+          k: encodeKey(2),
+          formula: "Buih (Busa) = Gas dalam Cair",
+          steps: "Buih merupakan sistem koloid dengan fase terdispersi <strong>gas</strong> di dalam medium pendispersi <strong>zat cair</strong> (contoh: buih sabun, krim kocok). Sedangkan gas dalam zat padat disebut buih padat."
         },
-
-        // KELOMPOK 4: Tata Nama Senyawa Turunan Alkana (No. 32 - 40)
+        // NO. 4
         {
-          groupId: "turunan-alkana",
-          shuffleWithin: true,
-          items: [
-            {
-              topic: "Tata Nama Alkanol (IUPAC)",
-              visualKey: "struct32",
-              q: "Perhatikan gambar struktur senyawa turunan alkana di atas!<br>Nama IUPAC senyawa tersebut adalah ....",
-              options: [
-                "1-butanol",
-                "2-butanol",
-                "3-butanol",
-                "2-metil-1-propanol",
-                "2-metil-2-propanol"
-              ],
-              k: encodeKey(1),
-              formula: "Alkanol (R&ndash;OH): Nomor Gugus &minus;OH Sekecil Mungkin",
-              steps: "Rantai induk terpanjang terdiri dari 4 atom karbon (butana). Penomoran dimulai dari ujung kanan agar gugus fungsi &minus;OH mendapat nomor terkecil (C-2), sehingga namanya <strong>2-butanol</strong>."
-            },
-            {
-              topic: "Tata Nama Alkohol (IUPAC & Trivial)",
-              visualKey: "struct33",
-              q: "Perhatikan gambar struktur senyawa alkohol di atas!<br>Nama IUPAC dan nama trivial yang tepat untuk senyawa tersebut adalah ....",
-              options: [
-                "2-metil-2-propanol dan tersier-butil alkohol",
-                "2-metil-1-propanol dan isobutil alkohol",
-                "2-butanol dan sekunder-butil alkohol",
-                "1-butanol dan n-butil alkohol",
-                "2-metil-2-propanol dan sekunder-butil alkohol"
-              ],
-              k: encodeKey(0),
-              formula: "Alkanol Tersier (R<sub>3</sub>C&ndash;OH)",
-              steps: "Rantai induk terpanjang terdiri dari 3 atom C (propana), dengan gugus &minus;OH dan cabang metil sama-sama berada di C nomor 2 &rArr; <strong>2-metil-2-propanol</strong>. Karena gugus &minus;OH terikat pada atom C tersier (mengikat 3 atom C lain) dengan total 4 atom C, nama trivialnya adalah <strong>tersier-butil alkohol</strong>."
-            },
-            {
-              topic: "Tata Nama Eter / Alkoksialkana",
-              visualKey: "struct34",
-              q: "Perhatikan gambar struktur senyawa eter di atas!<br>Nama IUPAC untuk senyawa tersebut adalah ....",
-              options: [
-                "metil isopropil eter",
-                "isopropil metil eter",
-                "1-metoksipropana",
-                "2-metoksipropana",
-                "etoksietana"
-              ],
-              k: encodeKey(3),
-              formula: "Alkoksialkana (R&ndash;O&ndash;R'): Rantai Pendek = Alkoksi, Rantai Panjang = Alkana",
-              steps: "Rantai karbon yang lebih panjang berjumlah 3 atom C (propana) sebagai rantai induk, sedangkan gugus &minus;OCH<sub>3</sub> (metoksi) terikat pada atom C nomor 2 dari rantai propana tersebut &rArr; <strong>2-metoksipropana</strong> (nama trivialnya: metil isopropil eter)."
-            },
-            {
-              topic: "Tata Nama Alkanal / Aldehid",
-              visualKey: "struct35",
-              q: "Perhatikan gambar struktur senyawa turunan alkana di atas!<br>Nama IUPAC senyawa tersebut adalah ....",
-              options: [
-                "2-metilbutanon",
-                "3-metilbutanal",
-                "2-metilbutanal",
-                "asam 2-metilbutanoat",
-                "2-metil-1-butanol"
-              ],
-              k: encodeKey(2),
-              formula: "Alkanal (R&ndash;CHO): Gugus Karbonil Selalu Nomor 1",
-              steps: "Gugus fungsi &minus;CHO selalu menjadi atom C nomor 1. Rantai induk terpanjang memuat 4 atom C (butanal) dengan cabang metil (&minus;CH<sub>3</sub>) di atom C nomor 2 &rArr; <strong>2-metilbutanal</strong>."
-            },
-            {
-              topic: "Tata Nama Alkanon / Keton (IUPAC)",
-              visualKey: "struct36",
-              q: "Perhatikan gambar struktur senyawa keton di atas!<br>Nama IUPAC senyawa tersebut adalah ....",
-              options: [
-                "2-metil-3-butanon",
-                "3-metil-2-butanon",
-                "2-metilbutanal",
-                "3-pentanon",
-                "metil propil keton"
-              ],
-              k: encodeKey(1),
-              formula: "Alkanon (R&ndash;CO&ndash;R'): Gugus &minus;CO&minus; Mendapat Nomor Terkecil",
-              steps: "Penomoran dimulai dari ujung kiri agar gugus keton (&minus;CO&minus;) mendapat nomor terkecil (C-2). Rantai induk terdiri atas 4 atom C (butanon) dengan cabang metil di C nomor 3 &rArr; <strong>3-metil-2-butanon</strong>."
-            },
-            {
-              topic: "Tata Nama Keton (Nama Lazim / Trivial)",
-              visualKey: "struct37",
-              q: "Perhatikan gambar struktur senyawa keton di atas!<br>Nama lazim (trivial) untuk senyawa tersebut adalah ....",
-              options: [
-                "etil propil keton",
-                "dimetil keton",
-                "metil butil keton",
-                "metil propil keton",
-                "dietil keton"
-              ],
-              k: encodeKey(3),
-              formula: "Nama Lazim Keton = Alkil Alkil Keton (Urutan Abjad)",
-              steps: "Di sebelah kiri gugus karbonil (&minus;CO&minus;) terikat gugus <strong>metil</strong> (&minus;CH<sub>3</sub>) dan di sebelah kanan terikat gugus <strong>propil</strong> (&minus;CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>). Sesuai urutan abjad, nama lazimnya adalah <strong>metil propil keton</strong>."
-            },
-            {
-              topic: "Tata Nama Asam Alkanoat",
-              visualKey: "struct38",
-              q: "Perhatikan gambar struktur asam karboksilat di atas!<br>Nama IUPAC senyawa tersebut adalah ....",
-              options: [
-                "asam 2-metilbutanoat",
-                "asam 3-metilbutanoat",
-                "asam 2-metilpropanoat",
-                "asam pentanoat",
-                "metil butanoat"
-              ],
-              k: encodeKey(1),
-              formula: "Asam Alkanoat (R&ndash;COOH): Gugus &minus;COOH Selalu Nomor 1",
-              steps: "Atom C pada gugus karboksil (&minus;COOH) selalu bernomor 1. Rantai induk terdiri atas 4 atom C (asam butanoat) dengan cabang metil pada atom C nomor 3 &rArr; <strong>asam 3-metilbutanoat</strong>."
-            },
-            {
-              topic: "Tata Nama Ester / Alkil Alkanoat",
-              visualKey: "struct39",
-              q: "Perhatikan gambar struktur senyawa ester di atas!<br>Nama IUPAC untuk senyawa ester tersebut adalah ....",
-              options: [
-                "propil etanoat",
-                "etil etanoat",
-                "etil propanoat",
-                "metil butanoat",
-                "dietil keton"
-              ],
-              k: encodeKey(2),
-              formula: "Alkil Alkanoat (R&ndash;COO&ndash;R'): R' = Alkil, R&ndash;COO&ndash; = Alkanoat",
-              steps: "Gugus alkil yang terikat langsung pada atom oksigen (&minus;O&minus;) adalah &minus;CH<sub>2</sub>CH<sub>3</sub> (<strong>etil</strong>), sedangkan rantai asam/karbonil CH<sub>3</sub>CH<sub>2</sub>COO&minus; memiliki 3 atom C (<strong>propanoat</strong>) &rArr; <strong>etil propanoat</strong>."
-            },
-            {
-              topic: "Tata Nama Alkil Halida (Haloalkana)",
-              visualKey: "struct40",
-              q: "Perhatikan gambar struktur senyawa alkil halida di atas!<br>Nama IUPAC yang benar untuk senyawa tersebut adalah ....",
-              options: [
-                "3-kloro-2-metilbutana",
-                "2-kloro-3-metilbutana",
-                "2-metil-3-klorobutana",
-                "1-kloro-2-metilbutana",
-                "2-kloropentana"
-              ],
-              k: encodeKey(1),
-              formula: "Haloalkana: Jika Posisi Cabang Simetris, Prioritaskan Urutan Abjad",
-              steps: "Rantai induk terpanjang terdiri dari 4 atom C (butana). Penomoran dari kiri maupun kanan sama-sama menempatkan cabang di nomor 2 dan 3, sehingga penomoran diprioritaskan berdasarkan urutan abjad cabang (<i>kloro</i> lebih dahulu daripada <i>metil</i>) &rArr; <strong>2-kloro-3-metilbutana</strong>."
-            }
-          ]
+          topic: "Sistem Koloid",
+          q: "4. Berikut beberapa sifat koloid :<br>1. Elektroforesis<br>2. Efek Tyndall<br>3. Koagulasi<br>4. Gerak Brown<br>5. Dialisis<br>Proses penjernihan air menggunakan tawas merupakan penerapan sifat koloid nomor",
+          options: [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          k: encodeKey(2),
+          formula: "Koagulasi = Penggumpalan Partikel Koloid",
+          steps: "Tawas (Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>) terionisasi menghasilkan ion Al<sup>3+</sup> bermuatan positif yang menetralkan dan menggumpalkan (<strong>koagulasi</strong>, nomor 3) partikel lumpur koloid yang bermuatan negatif sehingga mengendap."
+        },
+        // NO. 5
+        {
+          topic: "Sistem Koloid",
+          q: "5. Sifat adsorpsi koloid dimanfaatkan pada proses berikut kecuali",
+          options: [
+            "Pengobatan sakit perut",
+            "Pemurnian gula",
+            "Pemakaian deodorant",
+            "Penggumpalan karet",
+            "Pencucian dengan sabun"
+          ],
+          k: encodeKey(3),
+          formula: "Adsorpsi vs Koagulasi Koloid",
+          steps: "Penggumpalan karet (lateks dengan asam format/cuka) merupakan penerapan sifat <strong>koagulasi</strong>, bukan adsorpsi. Pilihan A (norit), B (pemutihan gula tebu), C (deodoran), dan E (sabun menyerap kotoran) memanfaatkan sifat adsorpsi."
+        },
+        // NO. 6
+        {
+          topic: "Sistem Koloid",
+          q: "6. Perhatikan campuran berikut!<br>1. NaCl + air<br>2. Tepung terigu + air panas<br>3. Sabun + air<br>4. Gula + air<br>Yang menghasilkan sistem koloid adalah",
+          options: [
+            "1,2,3",
+            "1,3,4",
+            "1,2,4",
+            "2 dan 3",
+            "2 dan 4"
+          ],
+          k: encodeKey(3),
+          formula: "Identifikasi Campuran Koloid vs Larutan Sejati",
+          steps: "Tepung terigu + air panas membentuk gel/sol (koloid) dan sabun + air membentuk koloid asosiasi/misel. Sedangkan NaCl + air (1) dan gula + air (4) membentuk <strong>larutan sejati</strong>."
+        },
+        // NO. 7
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "7. Sifat koligatif larutan adalah sifat yang bergantung pada ....",
+          options: [
+            "Jenis zat terlarut",
+            "Jenis zat pelaut",
+            "Jumlah zat pelarut",
+            "Jumlah zat terlarut",
+            "Konsentrasi larutan"
+          ],
+          k: encodeKey(3),
+          formula: "Definisi Sifat Koligatif Larutan",
+          steps: "Sifat koligatif larutan adalah sifat fisik larutan yang hanya bergantung pada <strong>jumlah partikel zat terlarut</strong> di dalam larutan, dan tidak bergantung pada jenis zat terlarutnya."
+        },
+        // NO. 8
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "8. Jika didalam suatu larutan yang dibuat dengan melarutkan 4,5 gram glukosa (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) dalam 100 gram air, kemolalanya adalah .... (Ar C = 12, H = 1, O = 16)",
+          options: [
+            "0,25 molal",
+            "0,4 molal",
+            "0,3 molal",
+            "0,5 molal",
+            "0,43 molal"
+          ],
+          k: encodeKey(0),
+          formula: "m = (gram / M<sub>r</sub>) &times; (1000 / p)",
+          steps: "M<sub>r</sub> C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> = (6 &times; 12) + (12 &times; 1) + (6 &times; 16) = 180.<br>m = (4,5 / 180) &times; (1000 / 100) = 0,025 &times; 10 = <strong>0,25 molal</strong>."
+        },
+        // NO. 9
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "9. Berapa Fraksi mol larutan 36 gram Glukosa (Mr=180) yang dilarutkan di 90 gram air ? Ar H=1, O=16",
+          options: [
+            "0,3840",
+            "0,0384",
+            "0,8340",
+            "26",
+            "5,2"
+          ],
+          k: encodeKey(1),
+          formula: "X<sub>t</sub> = n<sub>t</sub> / (n<sub>t</sub> + n<sub>p</sub>)",
+          steps: "n<sub>glukosa</sub> = 36 / 180 = 0,2 mol.<br>M<sub>r</sub> H<sub>2</sub>O = 18 &rArr; n<sub>air</sub> = 90 / 18 = 5 mol.<br>X<sub>glukosa</sub> = 0,2 / (0,2 + 5) = 0,2 / 5,2 &approx; 0,03846 (dibulatkan <strong>0,0384</strong>)."
+        },
+        // NO. 10
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "10. Berapa Fraksi mol pelarut dari larutan 20 gram NaOH yang dilarutkan di 36 gram air? Ar Na=23, O=16, H=1)",
+          options: [
+            "8",
+            "0,008",
+            "0,8",
+            "1,25",
+            "0,125"
+          ],
+          k: encodeKey(2),
+          formula: "X<sub>p</sub> = n<sub>p</sub> / (n<sub>p</sub> + n<sub>t</sub>)",
+          steps: "M<sub>r</sub> NaOH = 23 + 16 + 1 = 40 &rArr; n<sub>NaOH</sub> = 20 / 40 = 0,5 mol.<br>M<sub>r</sub> H<sub>2</sub>O = 18 &rArr; n<sub>air</sub> = 36 / 18 = 2 mol.<br>X<sub>pelarut (air)</sub> = 2 / (2 + 0,5) = 2 / 2,5 = <strong>0,8</strong>."
+        },
+        // NO. 11
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "11. Didalam suatu larutan yang telah dibuat dari 5 gram kristal NaOH yang dilarutkan ke dalam air hingga volumenya 500 mL, konsentrasinya adalah .... (Mr NaOH = 40)",
+          options: [
+            "0,1 mol/L",
+            "0,5 mol/L",
+            "0,25 mol/L",
+            "0,7 mol/L",
+            "0,35 mol/L"
+          ],
+          k: encodeKey(2),
+          formula: "M = (gram / M<sub>r</sub>) &times; (1000 / V<sub>mL</sub>)",
+          steps: "M = (5 / 40) &times; (1000 / 500) = 0,125 &times; 2 = <strong>0,25 mol/L</strong>."
+        },
+        // NO. 12
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "12. Larutan elektrolit biner 5,85 gram dalam 500 gram membeku pada suhu -1,24&deg;C jika Kf air = 1,86&deg;C/m. Mr yang dibutuhkan adalah ....",
+          options: [
+            "30,5",
+            "29,5",
+            "30,1",
+            "35,1",
+            "34,1"
+          ],
+          k: encodeKey(3),
+          formula: "&Delta;T<sub>f</sub> = (gram / M<sub>r</sub>) &times; (1000 / p) &times; K<sub>f</sub> &times; i",
+          steps: "Elektrolit biner (n = 2 &rArr; i = 2) dan &Delta;T<sub>f</sub> = 0 &minus; (&minus;1,24) = 1,24&deg;C.<br>1,24 = (5,85 / M<sub>r</sub>) &times; (1000 / 500) &times; 1,86 &times; 2<br>1,24 = 43,524 / M<sub>r</sub> &rArr; M<sub>r</sub> = 43,524 / 1,24 = <strong>35,1</strong>."
+        },
+        // NO. 13
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "13. Kenaikan titik didih larutan 5 molal sukrosa adalah .... (Kb air=0.51 &deg;C/molal)",
+          options: [
+            "2.51&deg;C",
+            "2.53&deg;C",
+            "2.55&deg;C",
+            "2.57&deg;C",
+            "2.59&deg;C"
+          ],
+          k: encodeKey(2),
+          formula: "&Delta;T<sub>b</sub> = m &times; K<sub>b</sub>",
+          steps: "Sukrosa adalah zat nonelektrolit (i = 1).<br>&Delta;T<sub>b</sub> = 5 molal &times; 0,51&deg;C/molal = <strong>2.55&deg;C</strong>."
+        },
+        // NO. 14
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "14. Sebanyak 46 gram gliserol (Mr = 92) dicampur dengan 27 gram air. Jika tekanan uap air pada suhu tersebut = 30 mmHg, tentukan tekanan uap larutan tersebut.",
+          options: [
+            "5,5",
+            "7,5",
+            "12,5",
+            "22,5",
+            "37,5"
+          ],
+          k: encodeKey(3),
+          formula: "P = X<sub>pelarut</sub> &times; P&deg;",
+          steps: "n<sub>gliserol</sub> = 46 / 92 = 0,5 mol; n<sub>air</sub> = 27 / 18 = 1,5 mol.<br>P = [1,5 / (1,5 + 0,5)] &times; 30 = (1,5 / 2) &times; 30 = 0,75 &times; 30 = <strong>22,5</strong> mmHg."
+        },
+        // NO. 15
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "15. Salah satu contoh penerapan titik beku dalam kehidupan sehari-hari adalah",
+          options: [
+            "Pembuatan es krim",
+            "Memasak",
+            "Laut mati",
+            "Kolam Apung",
+            "Pembuatan selai"
+          ],
+          k: encodeKey(0),
+          formula: "Penerapan Penurunan Titik Beku (&Delta;T<sub>f</sub>)",
+          steps: "Penambahan garam pada es batu di sekeliling wadah es krim menurunkan titik beku es di bawah 0&deg;C sehingga adonan es krim cepat membeku. (Laut mati dan kolam apung adalah contoh tekanan osmosis)."
+        },
+        // NO. 16
+        {
+          topic: "Sifat Koligatif Larutan",
+          q: "16. Minyak bumi terdiri dari fraksi-fraksi berat dan fraksi-fraksi ringan yang dibedakan atas dasar titik didihnya, penyulingan minyak bumi menjadi fraksi-fraksinya menggunakan prinsip sifat koligatif larutan yaitu",
+          options: [
+            "Penurunan tekanan uap",
+            "Kenaikan tekanan uap",
+            "Kenaikan titik didih",
+            "Penurunan titik beku",
+            "Tekanan osmosis"
+          ],
+          k: encodeKey(2),
+          formula: "Pemisahan Berdasarkan Perbedaan Titik Didih",
+          steps: "Penyulingan (destilasi bertingkat) memisahkan fraksi-fraksi minyak bumi berdasarkan perbedaan <strong>titik didih</strong> (konsep kenaikan titik didih)."
+        },
+        // NO. 17
+        {
+          topic: "Reaksi Redoks",
+          q: "17. Bilangan oksidasi Mn tertinggi terdapat dalam senyawa ....",
+          options: [
+            "MnCl<sub>2</sub>",
+            "MnO<sub>4</sub>",
+            "KMnO<sub>4</sub>",
+            "Mn<sub>2</sub>(SO)<sub>4</sub>",
+            "MnF<sub>2</sub>"
+          ],
+          k: encodeKey(2),
+          formula: "&Sigma; Biloks Senyawa Netral = 0 (Maksimum Biloks Mn = +7)",
+          steps: "Pada <strong>KMnO<sub>4</sub></strong>: (+1) + Mn + 4(&minus;2) = 0 &rArr; Mn = <strong>+7</strong> (biloks tertinggi alami mangan). Pada MnCl<sub>2</sub> dan MnF<sub>2</sub> biloks Mn = +2. *(Catatan: pada soal tertulis MnO<sub>4</sub> tanpa muatan minus yang kemungkinan salah ketik dari ion permanganat MnO<sub>4</sub><sup>&minus;</sup> yang biloksnya juga +7)*."
+        },
+        // NO. 18
+        {
+          topic: "Reaksi Redoks",
+          q: "18. Bilangan oksidasi Cl pada Cl<sub>2</sub>, KClO<sub>2</sub>, AlCl<sub>3</sub>, dan HClO berturut-turut adalah ....",
+          options: [
+            "0, +4 ,-1 ,dan +3",
+            "0, +2 ,+1, dan +3",
+            "0, +3, -1, dan +1",
+            "0, +3, +1, dan -1",
+            "0, +2, +1, dan -1"
+          ],
+          k: encodeKey(2),
+          formula: "Aturan Penentuan Bilangan Oksidasi",
+          steps: "&bull; Cl<sub>2</sub> (unsur bebas) = <strong>0</strong><br>&bull; KClO<sub>2</sub>: (+1) + Cl + 2(&minus;2) = 0 &rArr; Cl = <strong>+3</strong><br>&bull; AlCl<sub>3</sub>: (+3) + 3Cl = 0 &rArr; Cl = <strong>&minus;1</strong><br>&bull; HClO: (+1) + Cl + (&minus;2) = 0 &rArr; Cl = <strong>+1</strong>"
+        },
+        // NO. 19
+        {
+          topic: "Reaksi Redoks",
+          q: "19. Bilangan oksidasi N = 2 terdapat pada senyawa . . . .",
+          options: [
+            "KNO<sub>3</sub>",
+            "N<sub>2</sub>O<sub>5</sub>",
+            "NO",
+            "N<sub>2</sub>O<sub>3</sub>",
+            "N<sub>2</sub>H<sub>4</sub>"
+          ],
+          k: encodeKey(2),
+          formula: "&Sigma; Biloks Senyawa Netral = 0",
+          steps: "&bull; KNO<sub>3</sub>: N = +5<br>&bull; N<sub>2</sub>O<sub>5</sub>: N = +5<br>&bull; <strong>NO</strong>: N + (&minus;2) = 0 &rArr; N = <strong>+2</strong><br>&bull; N<sub>2</sub>O<sub>3</sub>: N = +3<br>&bull; N<sub>2</sub>H<sub>4</sub>: N = &minus;2"
+        },
+        // NO. 20
+        {
+          topic: "Reaksi Redoks",
+          q: "20. Contoh reaksi oksidasi adalah . . .<br>A. Ag<sup>+</sup> (aq) berubah menjadi Ag (s)<br>B. Cl<sub>2</sub> (g) berubah menjadi Cl<sup>&minus;</sup> (aq)<br>C. I<sup>&minus;</sup> (aq) berubah menjadi I<sub>2</sub> (s)<br>D. Cr<sup>6+</sup> berubah menjadi CrO<sub>4</sub><sup>&minus;2</sup><br>E. H<sub>2</sub>O (l) berubah menjadi OH<sup>&minus;</sup> (aq)",
+          options: [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          k: encodeKey(2),
+          formula: "Oksidasi = Kenaikan Bilangan Oksidasi",
+          steps: "Pada pilihan C, biloks I pada I<sup>&minus;</sup> adalah <strong>&minus;1</strong> dan berubah menjadi <strong>0</strong> pada I<sub>2</sub> (mengalami kenaikan biloks = oksidasi). Pilihan A dan B mengalami penurunan biloks (reduksi), sedangkan D dan E tidak mengalami perubahan biloks."
+        },
+        // NO. 21
+        {
+          topic: "Reaksi Redoks",
+          q: "21. Contoh reaksi reduksi adalah<br>A. Na (s) berubah menjadi Na<sup>+</sup> (aq)<br>B. F<sup>&minus;</sup> (aq) berubah menjadi F<sub>2</sub> (g)<br>C. Cr<sup>3+</sup> (aq) berubah menjadi Cr (s)<br>D. H<sup>+</sup> (aq) berubah menjadi H<sub>2</sub>O (l)<br>E. Ni (s) berubah menjadi Ni<sup>2+</sup> (aq)",
+          options: [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          k: encodeKey(2),
+          formula: "Reduksi = Penurunan Bilangan Oksidasi",
+          steps: "Pada pilihan C, biloks Cr pada Cr<sup>3+</sup> adalah <strong>+3</strong> dan turun menjadi <strong>0</strong> pada Cr(s) sehingga mengalami reaksi reduksi. Pilihan A, B, dan E adalah oksidasi, sedangkan D bukan redoks."
+        },
+        // NO. 22
+        {
+          topic: "Penyetaraan Reaksi Redoks",
+          q: "22. Koefisien reaksi berturut-turut yang sesuai untuk menyetarakan reaksi berikut adalah :<br>aH<sub>2</sub> + bI<sub>2</sub> &rarr; cHI",
+          options: [
+            "1,1,1",
+            "2,1,1",
+            "1,2,1",
+            "1,1,2",
+            "2,2,1"
+          ],
+          k: encodeKey(3),
+          formula: "Jumlah Atom Ruas Kiri = Jumlah Atom Ruas Kanan",
+          steps: "Persamaan reaksi setara: <strong>1</strong>H<sub>2</sub> + <strong>1</strong>I<sub>2</sub> &rarr; <strong>2</strong>HI (2 atom H dan 2 atom I di kiri maupun di kanan). Koefisiennya adalah <strong>1, 1, 2</strong>."
+        },
+        // NO. 23
+        {
+          topic: "Penyetaraan Reaksi Redoks",
+          q: "23. Koefisien reaksi berturut-turut yang sesuai untuk menyetarakan reaksi berikut adalah:<br>aCu + bNO<sub>3</sub><sup>&minus;</sup> + cH<sup>+</sup> &rarr; dCu<sup>2+</sup> + eNO<sub>2</sub> + fH<sub>2</sub>O",
+          options: [
+            "1,2,2,2,4,6",
+            "1,2,4,1,2,2",
+            "1,2,3,2,4,6",
+            "1,2,3,4,5,6",
+            "6,5,4,3,2,1"
+          ],
+          k: encodeKey(1),
+          formula: "Penyetaraan Reaksi Redoks Suasana Asam",
+          steps: "Cu &rarr; Cu<sup>2+</sup> + 2e<sup>&minus;</sup> (kali 1)<br>NO<sub>3</sub><sup>&minus;</sup> + 2H<sup>+</sup> + e<sup>&minus;</sup> &rarr; NO<sub>2</sub> + H<sub>2</sub>O (kali 2)<br>Hasil setara: <strong>1</strong>Cu + <strong>2</strong>NO<sub>3</sub><sup>&minus;</sup> + <strong>4</strong>H<sup>+</sup> &rarr; <strong>1</strong>Cu<sup>2+</sup> + <strong>2</strong>NO<sub>2</sub> + <strong>2</strong>H<sub>2</sub>O."
+        },
+        // NO. 24
+        {
+          topic: "Elektrolisis & Hukum Faraday",
+          q: "24. Pada elektrolisis larutan CuSO<sub>4</sub> dengan elektrode Pt, dialirkan arus listrik 2 Ampere selama 965 detik (Ar Cu=63,5) maka banyaknya logam Cu (2+) yang dihasilkan ... mg",
+          options: [
+            "317,5",
+            "635,0",
+            "952,5",
+            "1.270",
+            "1.905"
+          ],
+          k: encodeKey(1),
+          formula: "W = (e &times; i &times; t) / 96.500  (1 gram = 1.000 mg)",
+          steps: "e = A<sub>r</sub> / n = 63,5 / 2 = 31,75.<br>W = (31,75 &times; 2 &times; 965) / 96.500 = 0,635 gram.<br>Konversi ke miligram: 0,635 &times; 1.000 = <strong>635,0 mg</strong>."
+        },
+        // NO. 25
+        {
+          topic: "Sel Volta",
+          q: "25. Diketahui<br>Ag<sup>+</sup> | Ag &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E&deg; = + 0,80<br>Cd<sup>2+</sup> | Cd &nbsp;&nbsp;&nbsp;&nbsp; E&deg; = - 0,40<br>Potensial sel yang dihasilkan dari pasangan elektrode Cd dengan Ag adalah ...",
+          options: [
+            "0,40 V",
+            "0,44 V",
+            "0,76 V",
+            "0,80 V",
+            "1,20 V"
+          ],
+          k: encodeKey(4),
+          formula: "E&deg;<sub>sel</sub> = E&deg;<sub>katoda</sub> &minus; E&deg;<sub>anoda</sub>",
+          steps: "Katoda (E&deg; lebih besar) = Ag (+0,80 V); Anoda (E&deg; lebih kecil) = Cd (&minus;0,40 V).<br>E&deg;<sub>sel</sub> = +0,80 &minus; (&minus;0,40) = <strong>1,20 V</strong>."
+        },
+        // NO. 26
+        {
+          topic: "Sel Volta",
+          q: "26. Diketahui<br>Cr<sup>3+</sup> + 3 e<sup>&minus;</sup> &rarr; Cr &nbsp;&nbsp; E&deg; = -0,71 volt<br>Ni<sup>2+</sup> + 2 e<sup>&minus;</sup> &rarr; Ni &nbsp;&nbsp; E&deg; = -0,25 volt<br>Dari data diatas, Reaksi yang terjadi di katoda adalah<br>A. Cr<sup>3+</sup> + 3e &rarr; Cr<br>B. Cr &rarr; Cr<sup>3+</sup> + 3e<br>C. Ni<sup>2+</sup> + 2e &rarr; Ni<br>D. Ni &rarr; Ni<sup>2+</sup> + 2e<br>E. Cr + Ni &rarr; Cr<sup>3+</sup> + Ni<sup>2+</sup>",
+          options: [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          k: encodeKey(2),
+          formula: "Katoda = Reaksi Reduksi (E&deg; Lebih Besar)",
+          steps: "Karena nilai E&deg; Ni (&minus;0,25 V) lebih besar daripada E&deg; Cr (&minus;0,71 V), maka Ni<sup>2+</sup> mengalami reduksi di katoda: <strong>Ni<sup>2+</sup> + 2e &rarr; Ni</strong> (pilihan C)."
+        },
+        // NO. 27
+        {
+          topic: "Sel Volta",
+          q: "27. Mg | Mg<sup>2+</sup> || Ag<sup>+</sup> | Ag &nbsp;&nbsp;&nbsp;&nbsp; E = 3,17 V<br>Cd | Cd<sup>2+</sup> || Ag<sup>+</sup> | Ag &nbsp;&nbsp;&nbsp;&nbsp; E = 1,20 V<br>Mn | Mn<sup>2+</sup> || Cd<sup>2+</sup> | Cd &nbsp;&nbsp; E = 0,79 V<br>Berapa nilai E notasi sel Mg | Mg<sup>2+</sup> || Mn<sup>+</sup> | Mn?",
+          options: [
+            "1,18 V",
+            "5,16 V",
+            "2,76 V",
+            "3,58 V",
+            "-5,16 V"
+          ],
+          k: encodeKey(0),
+          formula: "Penjumlahan Reaksi Sel (Hukum Hess Elektrokimia)",
+          steps: "1) Mg | Mg<sup>2+</sup> || Ag<sup>+</sup> | Ag (E = +3,17 V)<br>2) Ag | Ag<sup>+</sup> || Cd<sup>2+</sup> | Cd (E = &minus;1,20 V, reaksi ke-2 dibalik)<br>3) Cd | Cd<sup>2+</sup> || Mn<sup>2+</sup> | Mn (E = &minus;0,79 V, reaksi ke-3 dibalik)<br>Jumlahkan: E = 3,17 &minus; 1,20 &minus; 0,79 = <strong>1,18 V</strong>."
+        },
+        // NO. 28
+        {
+          topic: "Sel Volta",
+          q: "28. Dari notasi sel Mg | Mg<sup>2+</sup> || Mn<sup>+</sup> | Mn, yang merupakan anoda Adalah",
+          options: [
+            "Mg",
+            "Mg2+",
+            "Mn+",
+            "Mn",
+            "Semua yang bernilai positif"
+          ],
+          k: encodeKey(0),
+          formula: "Notasi Sel: Anoda | Ion Anoda || Ion Katoda | Katoda",
+          steps: "Pada notasi sel, ruas di sebelah kiri jembatan garam (||) menunjukkan reaksi oksidasi di anoda (Mg &rarr; Mg<sup>2+</sup> + 2e<sup>&minus;</sup>), sehingga elektroda anodanya adalah logam <strong>Mg</strong>."
+        },
+        // NO. 29
+        {
+          topic: "Elektrolisis",
+          q: "29. Apa reaksi yang terjadi di katoda pada larutan CaCl<sub>2</sub><br>A. 2Cl<sup>&minus;</sup> &rarr; Cl<sub>2</sub> + 2e<sup>&minus;</sup><br>B. Ca<sup>2+</sup> + 2e<sup>&minus;</sup> &rarr; Ca<br>C. 2H<sub>2</sub>O + 2e<sup>&minus;</sup> &rarr; 2OH<sup>&minus;</sup> + H<sub>2</sub><br>D. Ca &rarr; Ca<sup>2+</sup> + 2e<sup>&minus;</sup><br>E. 4OH<sup>&minus;</sup> &rarr; 2H<sub>2</sub>O + O<sub>2</sub> + 4e<sup>&minus;</sup>",
+          options: [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          k: encodeKey(2),
+          formula: "Katoda Larutan Kation Golongan IIA &rarr; Air Tereduksi",
+          steps: "Karena berupa <strong>larutan</strong> dan kation Ca<sup>2+</sup> berasal dari Golongan IIA, maka ion logamnya tidak tereduksi; yang tereduksi di katoda adalah air: <strong>2H<sub>2</sub>O + 2e<sup>&minus;</sup> &rarr; 2OH<sup>&minus;</sup> + H<sub>2</sub></strong> (pilihan C)."
+        },
+        // NO. 30
+        {
+          topic: "Elektrolisis & Hukum Faraday",
+          q: "30. Berapa faraday yang diperlukan untuk mereduksi 60 gram ion kalsium menjadi logam kalsium .... (Ar = Ca = 40)",
+          options: [
+            "1,0",
+            "1,5",
+            "2,0",
+            "3,0",
+            "4,0"
+          ],
+          k: encodeKey(3),
+          formula: "Jumlah Faraday (F) = mol &times; n",
+          steps: "mol Ca = 60 / 40 = 1,5 mol.<br>Reaksi reduksi: Ca<sup>2+</sup> + 2e<sup>&minus;</sup> &rarr; Ca (n = 2).<br>Faraday = 1,5 &times; 2 = <strong>3,0</strong> Faraday."
+        },
+        // NO. 31
+        {
+          topic: "Elektrolisis & Hukum Faraday",
+          q: "31. Sejumlah arus listrik dialirkan melalui larutan AgNO<sub>3</sub> dan larutan CuSO<sub>4</sub> yang membentuk Ag<sup>+</sup> dan Cu<sup>2+</sup>. Bila logam perak yang diendapkan sebanyak 21,6 gram, berapa gram logam tembaga yang diendapkan? Ar Ag=108, Cu= 63,5",
+          options: [
+            "6,35 gram",
+            "3,75 gram",
+            "0,635 gram",
+            "0,375 gram",
+            "7,2 gram"
+          ],
+          k: encodeKey(0),
+          formula: "W<sub>1</sub> / e<sub>1</sub> = W<sub>2</sub> / e<sub>2</sub>  (Hukum II Faraday)",
+          steps: "e<sub>Ag</sub> = 108 / 1 = 108; e<sub>Cu</sub> = 63,5 / 2 = 31,75.<br>21,6 / 108 = W<sub>Cu</sub> / 31,75<br>0,2 = W<sub>Cu</sub> / 31,75 &rArr; W<sub>Cu</sub> = 0,2 &times; 31,75 = <strong>6,35 gram</strong>."
+        },
+        // NO. 32
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct32",
+          q: "32. Gugus fungsi dari gambar ini adalah",
+          options: [
+            "Alkohol",
+            "Eter",
+            "Keton",
+            "Aldehid",
+            "Ester"
+          ],
+          k: encodeKey(3),
+          formula: "Gugus Fungsi &minus;CHO = Aldehid (Alkanal)",
+          steps: "Struktur atom karbon yang mengikat rangkap oksigen (=O) sekaligus mengikat tunggal hidrogen (&minus;H) membentuk gugus <strong>&minus;CHO</strong> yang merupakan gugus fungsi <strong>Aldehid</strong>."
+        },
+        // NO. 33
+        {
+          topic: "Senyawa Turunan Alkana",
+          q: "33. Berapa gugus fungsi dalam senyawa turunan alkana?",
+          options: [
+            "6",
+            "7",
+            "5",
+            "8",
+            "2"
+          ],
+          k: encodeKey(1),
+          formula: "7 Golongan Senyawa Turunan Alkana",
+          steps: "Dalam materi Kimia SMA, senyawa turunan alkana terbagi menjadi <strong>7</strong> golongan gugus fungsi: Haloalkana (&minus;X), Alkohol (&minus;OH), Eter (&minus;O&minus;), Aldehid (&minus;CHO), Keton (&minus;CO&minus;), Asam karboksilat (&minus;COOH), dan Ester (&minus;COO&minus;)."
+        },
+        // NO. 34
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct34",
+          q: "34. Nama trivial dari senyawa dibawah adalah",
+          options: [
+            "Etil etil eter",
+            "Etoksi etana",
+            "Dietil keton",
+            "Dimetil eter",
+            "Dietil eter"
+          ],
+          k: encodeKey(4),
+          formula: "Tata Nama Trivial Eter = Alkil Alkil Eter",
+          steps: "Gugus eter (&minus;O&minus;) mengikat dua gugus etil (&minus;CH<sub>2</sub>&minus;CH<sub>3</sub>) di kedua sisinya, sehingga nama trivialnya adalah <strong>Dietil eter</strong> (sedangkan Etoksi etana adalah nama IUPAC-nya)."
+        },
+        // NO. 35
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct35",
+          q: "35. Nama IUPAC dari senyawa dibawah adalah",
+          options: [
+            "2,2-dimetil-4-pentanon",
+            "2-metil-3-heksanon",
+            "2,2-dimetil-4-pentanol",
+            "4,4-dimetil-2-pentanon",
+            "4,4-dimetil-2-pentanal"
+          ],
+          k: encodeKey(3),
+          formula: "Alkanon (Keton): Gugus &minus;CO&minus; Mendapat Nomor Terkecil",
+          steps: "Penomoran dimulai dari ujung kanan yang paling dekat dengan gugus keton (&minus;CO&minus; di C-2). Rantai induk terdiri atas 5 atom C (pentanon) dan terdapat dua cabang metil di C-4 &rArr; <strong>4,4-dimetil-2-pentanon</strong>."
+        },
+        // NO. 36
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct36",
+          q: "36. Nama IUPAC dari senyawa dibawah",
+          options: [
+            "3-metil-2-butanal",
+            "2,3-dimetil butanal",
+            "2-metil-1-pentanol",
+            "Heksanoat",
+            "Metil propil eter"
+          ],
+          k: encodeKey(1),
+          formula: "Alkanal (Aldehid): Karbon Gugus &minus;CHO Selalu Nomor 1",
+          steps: "Atom C pada gugus aldehid (&minus;CHO) menjadi C nomor 1. Rantai utama terpanjang memuat 4 atom C (butanal) dengan cabang metil pada C nomor 2 dan C nomor 3 &rArr; <strong>2,3-dimetil butanal</strong>."
+        },
+        // NO. 37
+        {
+          topic: "Senyawa Turunan Alkana",
+          q: "37. Senyawa turunan alkana yang berikatan dengan golongan VIIA disebut",
+          options: [
+            "Ester",
+            "Eter",
+            "Keton",
+            "Asam Karboksilat",
+            "Haloalkana"
+          ],
+          k: encodeKey(4),
+          formula: "R&ndash;X (X = F, Cl, Br, I / Golongan VIIA)",
+          steps: "Senyawa turunan alkana yang atom hidrogennya disubstitusi oleh unsur halogen (Golongan VIIA: F, Cl, Br, I) disebut <strong>Haloalkana</strong> (alkil halida)."
+        },
+        // NO. 38
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct38_39",
+          q: "38. Nama IUPAC dari senyawa berikut",
+          options: [
+            "Metil metanoat",
+            "Etil etanoat",
+            "Dimetil eter",
+            "Asam etanoat",
+            "Metil-metil eter"
+          ],
+          k: encodeKey(3),
+          formula: "Asam Karboksilat (R&ndash;COOH)",
+          steps: "Senyawa pada soal memiliki gugus fungsi asam karboksilat (&minus;COOH). Dari seluruh pilihan pada nomor 38, satu-satunya nama golongan asam karboksilat adalah <strong>Asam etanoat</strong> *(catatan: gambar pada soal nomor 38 tercetak identik dengan soal nomor 39 yang berantai 3 karbon)*."
+        },
+        // NO. 39
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct38_39",
+          q: "39. Nama IUPAC dari senyawa di bawah Adalah",
+          options: [
+            "Asam Propanoat",
+            "Metil etanoat",
+            "1-propanol",
+            "2-metil-1-propanol",
+            "Metil etil eter"
+          ],
+          k: encodeKey(0),
+          formula: "Asam Alkanoat (R&ndash;COOH): 3 Atom C = Asam Propanoat",
+          steps: "Rantai karbon struktur H<sub>3</sub>C&minus;CH<sub>2</sub>&minus;COOH terdiri atas 3 atom karbon (propana) dengan gugus fungsi asam karboksilat (&minus;COOH), sehingga nama IUPAC-nya adalah <strong>Asam Propanoat</strong>."
+        },
+        // NO. 40
+        {
+          topic: "Senyawa Turunan Alkana",
+          visualKey: "struct40",
+          q: "40. Nama IUPAC dari senyawa di bawah Adalah",
+          options: [
+            "Etil propil eter",
+            "Etoksi propana",
+            "Etil metanoat",
+            "2-etil-Asam propanoat",
+            "2-pentanol"
+          ],
+          k: encodeKey(1),
+          formula: "Alkoksialkana (IUPAC Eter): Alkoksi (Pendek) + Alkana (Panjang)",
+          steps: "Struktur CH<sub>3</sub>&minus;CH<sub>2</sub>&minus;O&minus;CH<sub>2</sub>&minus;CH<sub>2</sub>&minus;CH<sub>3</sub> memiliki gugus etil (2 C) sebagai alkoksi (<strong>etoksi</strong>) dan rantai propil (3 C) sebagai rantai induk alkana (<strong>propana</strong>), sehingga nama IUPAC-nya adalah <strong>Etoksi propana</strong>."
         }
       ];
 
-      // Fisher-Yates Shuffle dasar
-      function shuffleArray(list) {
-        const arr = list.slice();
-        for (let i = arr.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          const temp = arr[i];
-          arr[i] = arr[j];
-          arr[j] = temp;
-        }
-        return arr;
-      }
-
-      // Acak urutan soal dan acak susunan pilihan PG (A-E) pada setiap soal
-      function prepareQuizData(groups) {
-        const allItems = [];
-        groups.forEach(function (grp) {
-          grp.items.forEach(function (item) {
-            allItems.push(item);
-          });
-        });
-
-        const shuffledQuestions = shuffleArray(allItems);
-
-        return shuffledQuestions.map(function (item) {
-          const origCorrectIdx = decodeKey(item.k);
-          const pairedOptions = item.options.map(function (optText, idx) {
-            return {
-              text: optText,
-              isCorrect: idx === origCorrectIdx
-            };
-          });
-          const shuffledOptions = shuffleArray(pairedOptions);
-          const newCorrectIdx = shuffledOptions.findIndex(function (opt) {
-            return opt.isCorrect;
-          });
-
-          return {
-            topic: item.topic,
-            visualKey: item.visualKey || null,
-            q: item.q,
-            options: shuffledOptions.map(function (opt) { return opt.text; }),
-            k: encodeKey(newCorrectIdx),
-            formula: item.formula,
-            steps: item.steps
-          };
-        });
-      }
-
-      let questions = prepareQuizData(questionGroups);
+      let questions = rawQuestions.slice();
       const letters = ["A", "B", "C", "D", "E"];
       let currentIndex = 0;
       let userAnswers = new Array(questions.length).fill(null);
@@ -2426,7 +2360,7 @@
       }
 
       function resetAll() {
-        questions = prepareQuizData(questionGroups);
+        questions = rawQuestions.slice();
         currentIndex = 0;
         userAnswers = new Array(questions.length).fill(null);
         revealedQuestions = new Array(questions.length).fill(false);
